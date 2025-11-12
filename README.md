@@ -203,7 +203,7 @@ Detector Fake News/
 
 ## 📄 Licence
 
-[À compléter selon votre licence]
+Ce projet est distribué sous licence MIT. Consultez `LICENSE` pour les détails.
 
 ## 👥 Auteurs
 
