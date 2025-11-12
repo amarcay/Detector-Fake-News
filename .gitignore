@@ -1,0 +1,5 @@
+.env
+test.ipynb
+uv.lock
+venv/
+__pycache__/
